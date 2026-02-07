@@ -1,5 +1,5 @@
 public class Conditional {
-    static void main() {
+    static void main(String[] args) {
         int releaseYear = 2006;
         boolean includedInSubscription = true;
         double filmRating = 8.1;

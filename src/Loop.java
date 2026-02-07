@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class Loop {
-    static void main() {
+    static void main(String[] args) {
         Scanner reader = new Scanner(System.in);
         double averageRating = 0;
         double rating = 0;

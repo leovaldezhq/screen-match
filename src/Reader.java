@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class Reader {
-    static void main() {
+    static void main(String[] args) {
         Scanner reader = new Scanner(System.in);
 
         System.out.println("Type in your favourite movie");
